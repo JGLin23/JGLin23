@@ -18,4 +18,4 @@ from first commit to the App Store on my own.
 - I write down the decisions that weren't obvious: why the weight is stored once in
   kilograms, why sync turns on only after a data reconciliation, why the chat polls.
 
-**Contact:** lingang109@outlook.com · [Petlog support](https://jglin23.github.io/petlog-support/)
+**Contact:** johnlin.developer@gmail.com · [Petlog support](https://jglin23.github.io/petlog-support/)
