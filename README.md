@@ -1,4 +1,4 @@
-### Gang Lin — full-stack developer, Melbourne
+### John Lin (Gang Lin) — full-stack developer, Melbourne
 
 I build web apps in **Next.js / TypeScript** and **PHP / MySQL**, and I've taken an iOS app
 from first commit to the App Store on my own.
