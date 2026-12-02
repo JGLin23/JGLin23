@@ -5,8 +5,8 @@ from first commit to the App Store on my own.
 
 | Project | What it is | |
 | --- | --- | --- |
-| **Shop Management System** | Back-office demo for a multi-store food business: HACCP records, cash check-out with variance, supplier ordering, rostering, role-based access. Next.js 16, React 19, 96 tests, CI. | [demo](https://management-demo-opal.vercel.app) · [code](https://github.com/JGLin23/Management-Demo) |
-| **Writing service demo** | Three parts of a client website built with a university team: request and admin dashboard, client–admin chat, watermarked photo sales. Rebuilt in Next.js because the original is someone else's MySQL. | [demo](https://writing-service-demo.vercel.app) · [code](https://github.com/JGLin23/writing-service-demo) |
+| **Store ops console** | Back-office demo for a multi-store food business: HACCP records, cash check-out with variance, supplier ordering, rostering, role-based access. Next.js 16, React 19, 96 tests, CI. | [demo](https://management-demo-opal.vercel.app) · [code](https://github.com/JGLin23/store-ops-console) |
+| **Studio portal demo** | Three parts of a client website built with a university team: request and admin dashboard, client–admin chat, watermarked photo sales. Rebuilt in Next.js because the original is someone else's MySQL. | [demo](https://writing-service-demo.vercel.app) · [code](https://github.com/JGLin23/studio-portal-demo) |
 
 **How I work**
 
