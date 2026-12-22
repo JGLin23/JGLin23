@@ -1,22 +1,23 @@
 ### John (Gang) Lin — full-stack developer, Melbourne
 
-I build web apps in **Next.js / TypeScript** and **PHP / MySQL**, and I've taken an iOS app
-from first commit to the App Store on my own.
+I build web apps with **Next.js, TypeScript, PHP and MySQL**. I built **FanDial** for macOS
+with **Swift and SwiftUI** and independently shipped an iOS app to the App Store.
 
-| Project | What it is | |
+| Project | What it does | Links |
 | --- | --- | --- |
-| **Store ops console** | Back-office demo for a multi-store food business: HACCP records, cash check-out with variance, supplier ordering, rostering, role-based access. Next.js 16, React 19, 96 tests, CI. | [demo](https://management-demo-opal.vercel.app) · [code](https://github.com/JGLin23/store-ops-console) |
-| **Studio portal demo** | Three parts of a client website built with a university team: request and admin dashboard, client–admin chat, watermarked photo sales. Rebuilt in Next.js because the original is someone else's MySQL. | [demo](https://writing-service-demo.vercel.app) · [code](https://github.com/JGLin23/studio-portal-demo) |
+| **FanDial** | Monitor temperatures and adjust fan speeds from the Mac menu bar. Signed, notarized by Apple and distributed through GitHub Releases with one-click updates. | [GitHub](https://github.com/JGLin23/FanDial) · [Download](https://github.com/JGLin23/FanDial/releases/latest) |
+| **Store ops console** | Back-office demo for a multi-store food business. Covers HACCP records, cash reconciliation, supplier orders, rostering and role-based access. Next.js 16, React 19, 96 tests, CI. | [demo](https://management-demo-opal.vercel.app) · [code](https://github.com/JGLin23/store-ops-console) |
+| **Studio portal demo** | A Next.js demo of my work on a university team project. It recreates the request and admin dashboard, client–admin chat and watermarked photo sales without connecting to the client’s database. | [demo](https://writing-service-demo.vercel.app) · [code](https://github.com/JGLin23/studio-portal-demo) |
 
 **How I work**
 
+- For FanDial, I test fan control with simulated sensors and check on my MacBook Pro that
+  macOS takes control again after sleep or an unexpected exit.
 - Tests go where the rules are — money, dates, permissions. The shop demo has 96 of them,
   and CI runs lint, typecheck, tests and a production build on every push.
-- A demo that admits what's mocked is worth more than one that pretends. Each README says
-  what's real, what's browser storage, and what the original PHP did differently.
-- I write down the decisions that weren't obvious: why the shop demo shows the store's screen
-  next to head office's, why "today" is a Melbourne date everywhere, why the chat still polls
-  every 10 seconds.
+- In each demo’s README, I explain which features use sample data, what the browser stores
+  and how the original PHP implementation worked.
+- I document design decisions, including why the store and head office views sit side by side,
+  why the shop uses Melbourne time and why the chat polls every 10 seconds.
 
 **Open to full-stack roles in Melbourne.** johnlin.developer@gmail.com
-
