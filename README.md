@@ -20,5 +20,3 @@ from first commit to the App Store on my own.
 
 **Open to full-stack roles in Melbourne.** johnlin.developer@gmail.com
 
-<!-- Petlog goes here once the repo is public and its README is merged:
-| **Petlog** | ... | [App Store](https://apps.apple.com/app/id6759520851) · [source](https://github.com/JGLin23/Petlog) | -->
