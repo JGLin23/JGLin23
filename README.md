@@ -5,7 +5,7 @@ with **Swift and SwiftUI** and independently shipped an iOS app to the App Store
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **FanDial** | Monitor temperatures and adjust fan speeds from the Mac menu bar. Signed, notarized by Apple and distributed through GitHub Releases with one-click updates. | [GitHub](https://github.com/JGLin23/FanDial) · [Download](https://github.com/JGLin23/FanDial/releases/latest) |
+| **[FanDial for Mac](https://fandial.pages.dev/)** | Monitor temperatures and adjust fan speeds from the Mac menu bar. Signed, notarized by Apple and distributed through GitHub Releases with one-click updates. | [GitHub](https://github.com/JGLin23/FanDial) · [Download](https://github.com/JGLin23/FanDial/releases/latest) |
 | **Store ops console** | Back-office demo for a multi-store food business. Covers HACCP records, cash reconciliation, supplier orders, rostering and role-based access. Next.js 16, React 19, 96 tests, CI. | [demo](https://management-demo-opal.vercel.app) · [code](https://github.com/JGLin23/store-ops-console) |
 | **Studio portal demo** | A Next.js demo of my work on a university team project. It recreates the request and admin dashboard, client–admin chat and watermarked photo sales without connecting to the client’s database. | [demo](https://writing-service-demo.vercel.app) · [code](https://github.com/JGLin23/studio-portal-demo) |
 
